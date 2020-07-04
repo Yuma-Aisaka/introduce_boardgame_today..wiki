@@ -1,1 +1,1 @@
-Welcome to the introduce_boardgame_today. wiki!
+ここではボードゲームを毎日紹介しています（日曜日はお休み）
